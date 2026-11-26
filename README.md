@@ -7,7 +7,7 @@ I deploy, upgrade and harden CyberArk PAM Self-Hosted in enterprise and banking 
 ### Tools
 - [cyberark-html5gw-toolkit](https://github.com/maxkarpenko-sec/cyberark-html5gw-toolkit) - install, upgrade and repair the PSM HTML5 Gateway on RHEL / Rocky Linux
 - [cyberark-psmp-installer](https://github.com/maxkarpenko-sec/cyberark-psmp-installer) - PSM for SSH from pre-flight to Vault registration
-- [cyberark-pamcheck](https://github.com/maxkarpenko-sec/cyberark-pamcheck) - ~130 hardening and best-practice checks for Vault, PVWA, CPM, PSM and CCP with an HTML report
+- [cyberark-hardening-check](https://github.com/maxkarpenko-sec/cyberark-hardening-check) - ~130 hardening and best-practice checks for Vault, PVWA, CPM, PSM and CCP with an HTML report
 - [cyberark-pam-toolbox](https://github.com/maxkarpenko-sec/cyberark-pam-toolbox) - CP / CCP integration examples, Identity Connector log viewer
 
 ### Stack
