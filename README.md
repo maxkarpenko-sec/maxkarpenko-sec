@@ -11,6 +11,6 @@ I deploy, upgrade and harden CyberArk PAM Self-Hosted in enterprise and banking 
 - [cyberark-pam-toolbox](https://github.com/maxkarpenko-sec/cyberark-pam-toolbox) - CP / CCP integration examples, Identity Connector log viewer
 
 ### Stack
-CyberArk PAM (Vault, PVWA, CPM, PSM, PSMP, PTA, HTML5 Gateway, CP/CCP) · Windows Server · RHEL / Rocky Linux · IIS · Tomcat · Active Directory / LDAP · RADIUS / MFA · HSM · PowerShell · Bash
+CyberArk PAM (Vault, PVWA, CPM, PSM, PSMP, PTA, HTML5 Gateway, CP/CCP) · Windows Server · RHEL / Rocky Linux · IIS · Tomcat · Active Directory / LDAP · RADIUS / MFA · PowerShell · Bash
 
 LinkedIn: https://www.linkedin.com/in/maxkarpenko-sec/
