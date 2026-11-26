@@ -1,16 +1,16 @@
-## Hi there 👋
+## Max Karpenko - CyberArk PAM Engineer
 
-<!--
-**maxkarpenko-sec/maxkarpenko-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I deploy, upgrade and harden CyberArk PAM Self-Hosted in enterprise and banking environments and automate the routine parts with Bash and PowerShell.
 
-Here are some ideas to get you started:
+**Certifications:** CyberArk Defender - PAM · CyberArk Sentry - PAM · CyberArk CDE - PAM Self-Hosted
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+- [cyberark-html5gw-toolkit](https://github.com/maxkarpenko-sec/cyberark-html5gw-toolkit) - install, upgrade and repair the PSM HTML5 Gateway on RHEL / Rocky Linux
+- [cyberark-psmp-installer](https://github.com/maxkarpenko-sec/cyberark-psmp-installer) - PSM for SSH from pre-flight to Vault registration
+- [cyberark-pamcheck](https://github.com/maxkarpenko-sec/cyberark-pamcheck) - ~130 hardening and best-practice checks for Vault, PVWA, CPM, PSM and CCP with an HTML report
+- [cyberark-pam-toolbox](https://github.com/maxkarpenko-sec/cyberark-pam-toolbox) - CP / CCP integration examples, Identity Connector log viewer
+
+### Stack
+CyberArk PAM (Vault, PVWA, CPM, PSM, PSMP, PTA, HTML5 Gateway, CP/CCP) · Windows Server · RHEL / Rocky Linux · IIS · Tomcat · Active Directory / LDAP · RADIUS / MFA · HSM · PowerShell · Bash
+
+LinkedIn: https://www.linkedin.com/in/maxkarpenko-sec/
